@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Your Name",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 240.6, "left": -115.8, "attrs": {} },
+    { "type": "wokwi-a4988", "id": "drv1", "top": 139.2, "left": 139.2, "attrs": {} },
+    { "type": "wokwi-stepper-motor", "id": "motor1", "top": -129.89, "left": 125.68, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 50, "left": 400, "attrs": {} }
+  ],
+  "connections": [
+    [ "uno:GND.1", "drv1:GND", "black", [] ],
+    [ "uno:5V", "drv1:VDD", "red", [ "v28.7", "h167", "v-259.28" ] ],
+    [ "uno:D2", "drv1:STEP", "green", [] ],
+    [ "motor1:A-", "drv1:2B", "purple", [ "v0" ] ],
+    [ "motor1:A+", "drv1:2A", "magenta", [ "v0" ] ],
+    [ "motor1:B+", "drv1:1A", "limegreen", [ "v0" ] ],
+    [ "motor1:B-", "drv1:1B", "yellow", [ "v0" ] ],
+    [ "drv1:SLEEP", "drv1:RESET", "green", [ "h-19.2", "v-9.6" ] ],
+    [ "drv1:STEP", "uno:12", "blue", [ "h0" ] ],
+    [ "drv1:DIR", "uno:11", "violet", [ "h0" ] ],
+    [ "drv1:ENABLE", "uno:4", "gray", [ "h-38.4", "v105.6" ] ],
+    [ "drv1:GND.1", "uno:GND.2", "black", [ "v0.08", "h9.75", "v240", "h-144" ] ]
+  ],
+  "dependencies": {}
+}
